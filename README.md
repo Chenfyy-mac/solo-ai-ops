@@ -26,6 +26,8 @@ to your own setup. It is the design, not a copy of a live environment.
 
 Static alternate: [`assets/architecture-v4.png`](assets/architecture-v4.png).
 
+Intro video (33 s, English): [`assets/solo-ai-ops-intro.mp4`](assets/solo-ai-ops-intro.mp4).
+
 ## How a request flows
 
 1. You message Dot (or Grok Bot).

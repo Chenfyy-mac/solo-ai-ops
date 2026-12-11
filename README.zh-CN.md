@@ -12,6 +12,8 @@
 
 见 [`assets/architecture-v5.png`](assets/architecture-v5.png)（英文渲染）。
 
+介绍视频（33 秒，英文画面）：[`assets/solo-ai-ops-intro.mp4`](assets/solo-ai-ops-intro.mp4)。
+
 - **用户 + 统一规则库**
 - **Dot**（目标与决策）· **Grok Bot**（驱动与督导）· **T3 Code**（执行与验收）
 - Dot 与 Grok Bot 同步规则与任务状态；Grok Bot 主动叫醒 Dot
