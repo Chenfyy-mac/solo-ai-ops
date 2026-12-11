@@ -1,0 +1,32 @@
+# Secrets and local state
+.env
+.env.*
+*.pem
+*.key
+*secret*
+*token*
+*credential*
+.peer-secrets/
+secrets/
+
+# Editor / OS
+.DS_Store
+Thumbs.db
+*.swp
+.idea/
+.vscode/
+
+# Scratch
+scratch/
+*.log
+__pycache__/
+*.pyc
+.venv/
+node_modules/
+
+# Do not ship live ledgers or event dumps
+**/events.jsonl
+**/wake_ledger.jsonl
+**/digest_*.jsonl
+**/callbacks/
+**/synced-policy.json

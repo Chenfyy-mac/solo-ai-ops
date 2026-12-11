@@ -1,0 +1,9 @@
+{
+  "note": "SHAPE ONLY — not a runnable policy. Live publications stay on the workstation.",
+  "top_level_keys": ["version", "seats", "roles"],
+  "ideas": {
+    "version": "pin the published policy version and fail closed on mismatch",
+    "seats": "named seats with provider/model/effort and hard excludes",
+    "roles": "map task roles (simple lead, hard lead, worker, reviewer, explorer) to ordered seat lists"
+  }
+}

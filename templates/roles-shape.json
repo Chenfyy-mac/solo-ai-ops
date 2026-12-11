@@ -1,0 +1,14 @@
+{
+  "note": "SHAPE ONLY — example of a local role table. Do not paste live model IDs, paths, or credentials.",
+  "top_level_keys": ["version", "roles", "budget", "mode", "runtimeMode", "dispatchDefaults", "meta"],
+  "role_count_example": 20,
+  "role_entry_fields_example": [
+    "provider",
+    "model",
+    "effort",
+    "family",
+    "internal_safe",
+    "options"
+  ],
+  "usage": "A router script reads this table + a published policy file and returns a seat for the current task. Bots must not hard-code model IDs from memory."
+}
